@@ -5,7 +5,7 @@ function hitungPoin(kehadiran: number) {
 function InfoSiswa() {
   return (
     <div style={{ border: "5px solid red", padding: "30px", marginTop: "30px", borderRadius: "20px", maxWidth: "300px" }}>
-      <h3>Nama Siswa: Nur Adi Nugroho</h3>
+      <h3>Nama Siswa: Ibnu Ardian Utama</h3>
       <p>Status: Aktif</p>
     </div>
   );
